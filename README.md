@@ -37,3 +37,10 @@
 
 La app es práctica de reforzamiento. No sustituye un curso, su evaluación ni la constancia DC-3.
 © SISEM Seguridad Industrial. Todos los derechos reservados.
+
+---
+
+<p align="center">
+  <sub>Desarrollado por <a href="https://andyclemente.com"><b>Andy Clemente Gago</b></a><br>
+  <a href="https://andyclemente.com">andyclemente.com</a> · <a href="https://github.com/AndyCG03">GitHub</a> · <a href="https://www.linkedin.com/in/andy-clemente-gago/">LinkedIn</a></sub>
+</p>
